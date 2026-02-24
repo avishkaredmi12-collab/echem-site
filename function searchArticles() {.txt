@@ -1,0 +1,13 @@
+function searchArticles() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    
+    if(input.includes("fluid")) {
+        window.location.href = "articles.html";
+    }
+    else if(input.includes("thermo")) {
+        window.location.href = "articles.html";
+    }
+    else {
+        alert("Article not found");
+    }
+}

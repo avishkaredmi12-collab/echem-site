@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Echem Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Echem Study Hub</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="articles.html">Articles</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Chemical Engineering Learning Platform</h2>
+    <p>Fluid Mechanics | Thermodynamics | Heat Transfer</p>
+</section>
+
+<section class="search-section">
+    <input type="text" id="searchInput" placeholder="Search articles...">
+    <button onclick="searchArticles()">Search</button>
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h3>Fluid Mechanics</h3>
+        <p>Continuity Equation and Bernoulli Theory</p>
+        <a href="articles.html">Read More</a>
+    </div>
+
+    <div class="card">
+        <h3>Thermodynamics</h3>
+        <p>First Law and Energy Balance</p>
+        <a href="articles.html">Read More</a>
+    </div>
+
+    <div class="card">
+        <h3>Heat Transfer</h3>
+        <p>Conduction, Convection, Radiation</p>
+        <a href="articles.html">Read More</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Echem Study Hub | Designed by Avishka</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
